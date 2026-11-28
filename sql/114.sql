@@ -10,14 +10,14 @@ with tbl AS (
     select
         ft.city_key,
         ft.param_key,
-        max(case when dl.location_type = 'Urban'      then 1 else 0 end) as in_urban,
+        max(case when dl.location_type = 'Urban' then 1 else 0 end) as in_urban,
         max(case when dl.location_type = 'Industrial' then 1 else 0 end) as in_industrial
     from ft_param_city_month_location ft
     left join dim_timemonth dt    ON dt.month_key = ft.month_key
     left join dim_locationtype dl ON dl.locationtype_key = ft.locationtype_key
     where dl.location_type in ('Urban','Industrial')
 		and (dt.year_num = 2024)
-    group by ft.city_key, ft.param_key
+    group by 1,2
 )
 
 select 
