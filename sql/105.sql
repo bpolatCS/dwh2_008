@@ -40,8 +40,8 @@ SELECT
     ) AS q3_kb_per_reading,
 
     ROUND(
-        SUM(f.data_volume_kb_sum)
-        FILTER (WHERE t.quarter_num = 4)::NUMERIC
+        (SUM(f.data_volume_kb_sum)
+FILTER (WHERE t.quarter_num = 4))::NUMERIC
         / NULLIF(
             SUM(f.reading_count)
             FILTER (WHERE t.quarter_num = 4), 0
@@ -72,4 +72,3 @@ ORDER BY
     c.city_name,
     p.category
 
-LIMIT 25;

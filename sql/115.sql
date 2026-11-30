@@ -67,6 +67,4 @@ HAVING COUNT(DISTINCT f.month_key) >= 6
 ORDER BY
     urban_alert_pct DESC,
     urban_readings DESC,
-    p.param_name ASC
-
-LIMIT 30;
+    p.param_name ASC;

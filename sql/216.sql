@@ -84,6 +84,4 @@ FROM calculated_percentages
 
 ORDER BY
     city_name,
-    quarter_num
-
-LIMIT 16;
+    quarter_num;

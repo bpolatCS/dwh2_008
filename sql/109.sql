@@ -48,6 +48,5 @@ GROUP BY
 ORDER BY
     c.country_name,
     p.category,
-    a.alert_rank
+    a.alert_rank;
 
-LIMIT 20;

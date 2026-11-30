@@ -96,6 +96,4 @@ WHERE rn = 1
 
 ORDER BY
     city_name,
-    param_name
-
-LIMIT 12;
+    param_name;

@@ -66,6 +66,4 @@ ORDER BY
     GROUPING(p.purpose),
     p.purpose,
     GROUPING(p.param_name),
-    p.param_name
-
-LIMIT 22;
+    p.param_name;
